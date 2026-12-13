@@ -83,7 +83,7 @@ h1,h2,h3{font-family:var(--font-display);font-weight:400;color:var(--heading);le
 @media (min-width:900px){.cards{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible;margin:0;padding:4px 0 18px}}
 .card{display:flex;flex-direction:column;scroll-snap-align:start;border:0;padding:0;border-radius:24px;overflow:hidden;background:var(--surface);box-shadow:var(--shadow-card);text-align:left;font:inherit;color:inherit;cursor:pointer;transition:transform .35s cubic-bezier(.2,.7,.2,1)}
 .card:hover{transform:translateY(-4px)}
-.card img{width:100%;height:auto;aspect-ratio:1/1.04;object-fit:cover;object-position:center 58%}
+.card img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center var(--y,58%)}
 .card-text{position:relative;display:block;padding:20px 54px 21px 20px}
 .card-text h3{font:600 23px/1.22 var(--font-body);letter-spacing:-.035em;margin:5px 0}
 .card-text p{font:450 16px/1.45 var(--font-body);color:var(--text-muted)}
@@ -367,13 +367,14 @@ const MOODS = [
 const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 const main = document.getElementById("moods");
+const CROP = {"daisy":"4%","idole":"48%"};
 main.innerHTML = MOODS.map(m => `
   <section class="mood wrap" id="${m.id}" aria-labelledby="${m.id}-title">
     <div class="mood-head reveal"><h2 id="${m.id}-title">${m.title}</h2><p>${m.sub}</p></div>
     <div class="cards reveal">
       ${m.items.map(k => { const p = P[k]; return `
       <button class="card" type="button" data-k="${k}" aria-haspopup="dialog">
-        <img src="${k}.webp" width="900" height="1600" alt="" loading="lazy">
+        <img src="${k}.webp" width="900" height="1600" alt="" loading="lazy"${CROP[k] ? ` style="--y:${CROP[k]}"` : ""}>
         <span class="card-text"><span class="kicker">${esc(p.brand)}</span><h3>${esc(p.name)}</h3><p>${esc(p.tagline)}</p></span>
       </button>`;}).join("")}
     </div>
