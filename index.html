@@ -7,7 +7,7 @@
 <meta name="description" content="3ml & 5ml perfume decants from my own collection. Friends only, Calauag & Manila.">
 <meta property="og:title" content="decants · @danchingqueeeen">
 <meta property="og:description" content="3ml & 5ml perfume decants from my own collection.">
-<meta property="og:image" content="img/hero.webp">
+<meta property="og:image" content="hero.webp">
 <meta name="theme-color" content="#fbf1ec">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -160,7 +160,7 @@ footer a{text-decoration:none}
 <body>
 
 <header class="hero">
-  <img class="hero-img" src="img/hero.webp" alt="Parfums de Marly Valaya and Delina Exclusif on a pink stone pedestal with peach and lychee">
+  <img class="hero-img" src="hero.webp" alt="Parfums de Marly Valaya and Delina Exclusif on a pink stone pedestal with peach and lychee">
   <div class="hero-fade"></div>
   <div class="hero-card">
     <div class="kicker">@danchingqueeeen &nbsp;·&nbsp; decants</div>
@@ -381,7 +381,7 @@ main.innerHTML = MOODS.map(m => `
     <div class="cards reveal">
       ${m.items.map(k => { const p=P[k]; return `
       <button class="card" data-k="${k}" aria-label="${esc(p.name)} details">
-        <img src="img/${k}.webp" alt="${esc(p.name)} by ${esc(p.brand)}" loading="lazy">
+        <img src="${k}.webp" alt="${esc(p.name)} by ${esc(p.brand)}" loading="lazy">
         <span class="card-more">${more}</span>
         <span class="card-glass"><span class="kicker">${esc(p.brand)}</span><h3>${esc(p.name)}</h3><p>${esc(p.tagline)}</p></span>
       </button>`;}).join("")}
@@ -398,7 +398,7 @@ function open(k){
   const p = P[k];
   const tier = (name, arr) => `<div class="tier"><div class="tier-name">${name}</div><div class="notes">${arr.map(n=>`<span class="note">${ICON[fam(n)]}${esc(n)}</span>`).join("")}</div></div>`;
   panel.innerHTML = `
-    <div class="panel-img"><img src="img/${k}.webp" alt="${esc(p.name)}"><button class="close" aria-label="Close">${closeIco}</button></div>
+    <div class="panel-img"><img src="${k}.webp" alt="${esc(p.name)}"><button class="close" aria-label="Close">${closeIco}</button></div>
     <div class="panel-body">
       <div class="kicker">${esc(p.brand)}</div>
       <h2 id="dlg-name">${esc(p.name)}</h2>
