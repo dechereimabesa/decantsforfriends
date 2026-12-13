@@ -176,6 +176,7 @@ footer a{display:inline-block;padding:12px 4px;text-decoration:none}
   .tier{grid-template-columns:90px 1fr}
   .notes{overflow-wrap:anywhere}
 }
+@media (min-width:600px) and (max-width:850px){.intro img{object-position:50% 60%}}
 @media (max-width:759px){
   .perks{padding:10px 23px}
   .perk{display:grid;grid-template-columns:32px 1fr;column-gap:14px;padding:23px 0}
@@ -196,7 +197,7 @@ footer a{display:inline-block;padding:12px 4px;text-decoration:none}
 
 <header class="intro">
   <div class="intro-inner">
-    <img src="hero.webp" width="1200" height="2100" alt="Valaya and Delina Exclusif from my collection">
+    <img src="hero.webp" width="1200" height="2131" alt="Delina Exclusif and Valaya Exclusif from my collection">
     <div class="hello">
       <div class="kicker">decants for friends</div>
       <h1>“ano’ng perfume mo?”</h1>
@@ -229,7 +230,7 @@ footer a{display:inline-block;padding:12px 4px;text-decoration:none}
 
 <nav class="jump" aria-label="Jump to section">
   <div class="seg" id="seg">
-    <a href="#noticed" class="on" aria-current="true">Get noticed</a>
+    <a href="#noticed" class="on" aria-current="true">Main character</a>
     <a href="#cozy">Cozy</a>
     <a href="#everyday">Everyday</a>
     <a href="#fresh">Fresh</a>
@@ -357,9 +358,9 @@ const P = {
 };
 
 const MOODS = [
-  {id:"noticed", title:"For getting noticed", sub:"the ones people stop me to ask about", items:["valaya","delina-exclusif","miss-dior"]},
-  {id:"cozy", title:"For cozy nights", sub:"soft, warm, close to the skin", items:["bianco-latte","valaya-exclusif","good-girl"]},
-  {id:"everyday", title:"For everyday", sub:"easy, polished, no overthinking", items:["paradoxe","idole"]},
+  {id:"noticed", title:"For main character days", sub:"the ones people stop me to ask about", items:["valaya","delina-exclusif","miss-dior"]},
+  {id:"cozy", title:"For cozy nights", sub:"soft, warm, close to the skin", items:["bianco-latte","good-girl"]},
+  {id:"everyday", title:"For everyday", sub:"easy, polished, no overthinking", items:["valaya-exclusif","paradoxe","idole"]},
   {id:"fresh", title:"For fresh, sunny days", sub:"bagong ligo, all day", items:["sailing-day","daisy"]}
 ];
 
